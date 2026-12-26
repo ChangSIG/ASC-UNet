@@ -1,17 +1,18 @@
+# Modified from nnU-Net v2.6.2 for ASC-UNet.
 [project]
 name = "asc-unet"
 version = "1.0.0"
 requires-python = ">=3.10"
 description = "ASC-UNet for kidney and kidney tumor segmentation in CT, built on nnU-Net v2.6.2"
 readme = "README.md"
-license = { file = "LICENSE" }
+license = "LicenseRef-MITNC-1.0 AND Apache-2.0"
+license-files = ["LICENSE", "LICENSE.nnUNet"]
 classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
     "Intended Audience :: Science/Research",
     "Intended Audience :: Healthcare Industry",
     "Programming Language :: Python :: 3",
-    "License :: OSI Approved :: Apache Software License",
     "Topic :: Scientific/Engineering :: Artificial Intelligence",
     "Topic :: Scientific/Engineering :: Image Recognition",
     "Topic :: Scientific/Engineering :: Medical Science Apps.",
@@ -91,7 +92,7 @@ dev = [
 ]
 
 [build-system]
-requires = ["setuptools>=67.8.0"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]

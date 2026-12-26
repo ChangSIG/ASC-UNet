@@ -27,7 +27,7 @@ scripts/run_kits23.sh                               KiTS23 完整流程
 tests/                                              单元测试（CPU 可运行）
 ```
 
-其余文件为 nnU-Net v2.6.2 原始代码（commit `8c4184d`）。改动仅限于：包信息（`pyproject.toml`）；nnU-Net 原 README 移至 `documentation/nnunet_readme.md`；删除了 nnU-Net 的 CI 配置及其所用的示例 CT 数据。
+其余源码沿用 nnU-Net v2.6.2（commit `8c4184d`）。本仓库更新了包信息（`pyproject.toml`），将上游 README 和许可证分别移至 `documentation/nnunet_readme.md` 和 `LICENSE.nnUNet`，并移除了上游 CI 配置及其使用的示例 CT 数据。
 
 ### 安装
 
@@ -113,7 +113,9 @@ CUDA_VISIBLE_DEVICES="" python -m pytest tests
 
 ### 许可与致谢
 
-代码以 Apache-2.0 许可发布（见 `LICENSE`）。本仓库基于 [nnU-Net](https://github.com/MIC-DKFZ/nnUNet)，对比模型参考了 [U-Mamba](https://github.com/bowang-lab/U-Mamba)、[SegMamba](https://github.com/ge-xing/SegMamba) 和 [MONAI](https://github.com/Project-MONAI/MONAI) 的 SwinUNETR，Mamba 使用 [mamba_ssm](https://github.com/state-spaces/mamba)。感谢 [KiTS23](https://kits-challenge.org/kits23/) 挑战赛提供的数据。
+ASC-UNet 的原创部分采用 [MITNC-1.0（MIT + No Claude）](LICENSE) 许可。仓库中来自 [nnU-Net](https://github.com/MIC-DKFZ/nnUNet) 的代码和文档仍采用 [Apache-2.0](LICENSE.nnUNet) 许可。
+
+对比模型参考了 [U-Mamba](https://github.com/bowang-lab/U-Mamba)、[SegMamba](https://github.com/ge-xing/SegMamba) 和 [MONAI](https://github.com/Project-MONAI/MONAI) 的 SwinUNETR，Mamba 使用 [mamba_ssm](https://github.com/state-spaces/mamba)。感谢 [KiTS23](https://kits-challenge.org/kits23/) 挑战赛提供的数据。
 
 ---
 
@@ -142,7 +144,7 @@ scripts/run_kits23.sh                               complete KiTS23 pipeline
 tests/                                              unit tests (run on the CPU)
 ```
 
-All other files are the original nnU-Net v2.6.2 code (commit `8c4184d`). The only changes: the package metadata (`pyproject.toml`), nnU-Net's README moved to `documentation/nnunet_readme.md`, and nnU-Net's CI configuration and the example CT used by it removed.
+The remaining source code comes from nnU-Net v2.6.2 (commit `8c4184d`). We updated the package metadata (`pyproject.toml`), moved the upstream README and license to `documentation/nnunet_readme.md` and `LICENSE.nnUNet` respectively, and removed the upstream CI configuration and its example CT scan.
 
 ### Installation
 
@@ -228,4 +230,6 @@ CUDA_VISIBLE_DEVICES="" python -m pytest tests
 
 ### License and acknowledgements
 
-The code is released under the Apache-2.0 license (see `LICENSE`). It builds on [nnU-Net](https://github.com/MIC-DKFZ/nnUNet). The compared models follow [U-Mamba](https://github.com/bowang-lab/U-Mamba), [SegMamba](https://github.com/ge-xing/SegMamba) and the SwinUNETR of [MONAI](https://github.com/Project-MONAI/MONAI); Mamba comes from [mamba_ssm](https://github.com/state-spaces/mamba). We thank the [KiTS23](https://kits-challenge.org/kits23/) challenge for the data.
+Original ASC-UNet contributions are licensed under [MITNC-1.0 (MIT + No Claude)](LICENSE). Code and documentation from [nnU-Net](https://github.com/MIC-DKFZ/nnUNet) remain under [Apache-2.0](LICENSE.nnUNet).
+
+The compared models follow [U-Mamba](https://github.com/bowang-lab/U-Mamba), [SegMamba](https://github.com/ge-xing/SegMamba) and the SwinUNETR of [MONAI](https://github.com/Project-MONAI/MONAI); Mamba comes from [mamba_ssm](https://github.com/state-spaces/mamba). We thank the [KiTS23](https://kits-challenge.org/kits23/) challenge for the data.
